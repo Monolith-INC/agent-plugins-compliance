@@ -82,7 +82,7 @@ def render_for_host(
 
     if host == "codex":
         sandbox = host_cfg["sandboxMap"].get(access, "read-only")
-        escaped_body = body.rstrip().replace('"""', '\\"\\"\\"')
+        escaped_body = toml_escape(body.rstrip())
         return (
             f'name = "{toml_escape(agent_id)}"\n'
             f'description = "{toml_escape(description)}"\n'
