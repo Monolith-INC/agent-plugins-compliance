@@ -3,6 +3,11 @@
 All notable changes to `agent-plugins-compliance` will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-04
+
+### Fixed
+- Preserve backslashes, quotes, and line breaks in generated Codex compliance role instructions so both roles load after installation (AGE-217).
+
 ## [1.0.1] - 2026-11-21
 
 ### Fixed
